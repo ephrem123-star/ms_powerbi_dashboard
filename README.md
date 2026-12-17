@@ -1,23 +1,74 @@
-# Big Mart Sales Prediction Dashboard
+# BigMart Sales Analysis Dashboard | Power BI
 
-This repository contains a **Power BI dashboard** for analyzing and predicting sales of Big Mart stores using the popular Kaggle dataset. The dashboard provides insights into sales trends, store performance, and product categories.
+## Project Overview
+
+This project focuses on analyzing BigMart retail sales data using Microsoft Power BI to generate meaningful business insights and support data-driven decision-making.
+
+The dashboard explores sales performance across stores and product categories, helping identify patterns and understand differences in retail performance.
+
+## Business Objectives
+
+- Analyze overall sales performance across BigMart stores.
+- Examine sales distribution across product categories.
+- Compare total and average sales across different stores.
+- Explore historical sales patterns.
+- Present business insights through interactive Power BI visualizations.
 
 ## Dataset
 
-The dataset used is from [Kaggle: Big Mart Sales Dataset](https://www.kaggle.com/competitions/big-mart-sales-prediction/data). It includes:
+The project uses the BigMart Sales Dataset from Kaggle.
 
-- Store information
-- Product details
-- Historical sales data
+The dataset contains information about:
+- Product characteristics.
+- Store and outlet information.
+- Historical product sales.
 
-## Features
+## Tools and Technologies
 
-- **Sales Analysis:** Explore total and average sales by store and product category.
-- **Sales Prediction:** Forecast sales using historical trends.
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Visualization
+- Exploratory Data Analysis
 
-## Usage
+## Dashboard Preview
 
-1. Open the dashboard PDF to view sales insights.
-2. For full interactivity, open the Power BI `.pbix` file (not included in this repository).
+The exported Power BI dashboard is available in this repository as:
 
----
+`sales dashboard.pdf`
+
+Open the PDF file to explore the dashboard visualizations and sales insights.
+
+**Note:** The PDF is a static dashboard export. The editable Power BI `.pbix` file is not currently included in this repository.
+
+## Related Machine Learning Project
+
+This Business Intelligence project is complemented by a separate BigMart Sales Prediction project developed using XGBoost Regression.
+
+The machine learning component focuses on predicting product sales using product characteristics and outlet information.
+
+Machine Learning Repository:
+
+`ephrem123-star/my_first_machine_learning_project`
+
+## Project Structure
+
+```text
+ms_powerbi_dashboard/
+│
+├── README.md
+├── sales dashboard.pdf
+└── ~$les dashboard.pdf
+```
+
+## Author
+
+**Ephrem Ftye**
+
+BSc in Data Science | Bahir Dar University
+
+Areas of Interest:
+- Data Analytics
+- Business Intelligence
+- Machine Learning
+- Predictive Analytics
